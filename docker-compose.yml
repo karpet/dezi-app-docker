@@ -1,0 +1,12 @@
+services:
+  dezi-app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: dezi_app_container
+    ports:
+      - "5000:5000"
+    volumes:
+      - .:/app
+    environment:
+      - PERL_ENV=development
