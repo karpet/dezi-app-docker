@@ -2,8 +2,8 @@
 
 This project packages the full [Dezi](dezi.org) system as a single convenient Docker image.
 
-I found this necessary because [Lucy](https://metacpan.org/pod/Lucy)'s Clownfish component
-does not play nicely with `clang` compiler on MacOS.
+I found this necessary because [Lucy](https://metacpan.org/pod/Lucy)'s [Clownfish](https://metacpan.org/pod/Clownfish)
+component does not play nicely with `clang` compiler on MacOS.
 
 ## Get started
 
