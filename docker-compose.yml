@@ -8,5 +8,4 @@ services:
       - "5000:5000"
     volumes:
       - .:/app
-    environment:
-      - PERL_ENV=development
+    command: ["/usr/local/bin/dezi"]

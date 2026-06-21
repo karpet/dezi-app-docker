@@ -28,3 +28,8 @@ console:  ## Opens a one-off console -- see attach for connecting to running con
 .PHONY: build
 build: ## Build docker image
 	docker build $(BUILD_OPTS) -t $(DOCKER_IMG):$(DOCKER_TAG) . 
+
+.PHONY: upload
+upload: ## Push latest build to docker.io
+	docker tag $(DOCKER_IMG) $(DOCKER_USER)/$(DOCKER_IMG):$(DOCKER_TAG)
+	docker push $(DOCKER_USER)/$(DOCKER_IMG):$(DOCKER_TAG)

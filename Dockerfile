@@ -7,7 +7,8 @@ RUN apt-get update && \
     sed -i -e 's/# en_US.UTF-8 UTF-8/en_US.UTF-8 UTF-8/' /etc/locale.gen && \
     locale-gen
 
-RUN cpanm Dezi Dezi::App
+RUN cpanm Mail::Box::Manager Lingua::EN::Syllable Config::Any XML::Feed
+RUN cpanm Dezi Dezi::App Dezi::UI
 
 EXPOSE 5000
 
